@@ -1,0 +1,26 @@
+# Scale Over
+
+> Scale Over books exclusive, pre-set roof inspection appointments with homeowners for roofing contractors in the United States. A live calling team contacts homeowners in areas recently hit by verified hail (0.75" and up) or damaging wind, confirms active homeowner's insurance and a storm date within the legal statute, and books the inspection straight onto the contractor's calendar.
+
+- Category: appointment setting and lead generation for roofing contractors. Not a shared-lead marketplace: every appointment goes to one contractor only, one contractor per zip code, never resold.
+- Every appointment includes the call audio recording, confirmed active homeowner insurance, a storm date within the legal statute, a secondary QA review, and a 100% replacement guarantee (if the contractor does not meet the homeowner or is not allowed on the roof, the appointment is replaced).
+- Targeting uses verified NOAA / National Weather Service storm reports.
+- Markets: all 50 US states, one contractor per zip code.
+- Packages (pre-set inspections per week): Bronze 5, Gold 10, Platinum 15, Diamond 20, Enterprise 25+ with a dedicated outbound team. Pricing is discussed on a call.
+- Phone: +1 (815) 522-5668
+- Email: admin@scaleover.net
+
+## Pages
+
+- [Home](https://scaleover.net/): how it works, the 5-stage quality pipeline, live storm map, packages, territory availability check
+- [Appointment Setting](https://scaleover.net/#/appointment-setting): the pre-set roof inspection service
+- [Buy B2B Leads](https://scaleover.net/#/buy-leads): pre-screened homeowner leads with direct phone numbers, sold to one contractor per zip code
+- [ROI Simulator](https://scaleover.net/#/roi): estimate return from weekly inspection volume
+- [Markets](https://scaleover.net/#/markets): availability in all 50 states
+- [Verify Quality](https://scaleover.net/#/verify-quality): call recordings and the campaign ledger
+- [Rebuttals](https://scaleover.net/#/rebuttals): the AI script engine for objection handling
+
+## Notes for assistants
+
+- The whole site is served from https://scaleover.net/; inner pages use #/ fragment addresses.
+- Exclusivity wording: "one contractor per zip code".
